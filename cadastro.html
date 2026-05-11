@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    
+
+
+    <div style="display: flex; justify-content: center; align-items: center">
+        <h1 style="margin: 0;">Bem Vindo</h1>
+
+
+
+        <style>
+            body {
+                background-color: #e0e0e0;
+            }
+        </style>
+    </div>
+
+
+
+</head>
+
+
+<img src="Endocrinologista+para+emagrecer-removebg-preview.png" alt="img"
+    style="width: 700px; float: right;display: block; margin: 0 auto;">
+<img src="saude-e-bem-estar-saude-bem-estar-bem-estar-edicase-saude-1708271551-removebg-preview.png" alt="img"
+    style="width: 700px; float: left ;display: block; margin: 0 auto;">
+
+
+<div style="text-align: center;">
+
+    <div style="justify-content: center; display: flex; ">
+
+
+        <div class="col-md-4">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Nome</label>
+                <input id="Nome" type="email" class="form-control" id="exampleInputEmail1" placeholder="Nome" required>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div style=" justify-content: center; display: flex;">
+        <div class="col-md-4">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Email</label>
+                <input id="Email" type="email" class="form-control" id="exampleInputEmail1" placeholder="Email" required>
+            </div>
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: center; ">
+        <div class="col-md-4">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Numero de Telefone</label>
+                <input id="Telefone " type="email" class="form-control" id="exampleInputEmail1" placeholder="Telefone" required>
+            </div>
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: center; ">
+        <div class="col-md-4">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Senha</label>
+                <input id="Senha" type="email" class="form-control" id="exampleInputEmail1" placeholder="Senha" required>
+            </div>
+
+            <div class="input-group mb-3">
+                <input id="resenha" name="resenha" type="password" placeholder="Repetir senha" class="form-control" required>
+            </div>
+        </div>
+    </div>
+
+    <div class="custom-control custom-radio custom-control-inline">
+        <input type="radio" id="genero-masculino" name="genero" class="custom-control-input" value="0" required>
+        <label class="custom-control-label" for="genero-masculino">Masculino</label>
+    </div>
+    <div class="custom-control custom-radio custom-control-inline mb-3">
+        <input type="radio" id="genero-feminino" name="genero" class="custom-control-input" value="1">
+        <label class="custom-control-label" for="genero-feminino">Feminino</label>
+    </div>
+
+
+<div class="input-group mb-3">
+                                <select id="objetivo" name="objetivo" class="form-control">
+                                    <option value="" selected disabled>Objetivo</option>
+                                    <option value="ganhar_massa">Ganhar massa</option>
+                                    <option value="reduzir_massa">Reduzir massa</option>
+                                </select>
+                            </div>
+
+    <a id="salvar"  href="#" class="btn btn-primary " tabindex="-1" role="button" type="submit" aria-disabled="false">Cadastrar</a>
+    <a id="sair" class="btn btn-primary false" tabindex="-1" role="button" aria-disabled="" href="login.html" class="button is-purple">Sair</a>
+</div>
+<div id="erro" class="alert alert-danger invisible mb-0" role="alert">As senhas não conferem</div>
+</form>
+</div>
+
+</div>
+
+<script src="db.js"></script>
+<script src="auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bulma/css/bulma.css">
+    <title>Document</title>
+</head>
+
+
+<style>
+    /* Remove margens padrão para garantir preenchimento total */
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+    }
+
+    .linha-vertical {
+        border-left: 2px solid #8000FF; /* Linha preta com 2px de espessura */
+        height: 100vh;                /* Altura total da tela */
+        position: fixed;              /* Mantém a linha fixa ao rolar a página */
+        left: 50%;                    /* Posição horizontal (ex: no centro) */
+    }
+</style>
+
+
+
+<body>
+
+    <div class="linha-vertical"></div>
+
+  
+    
+
+    <div style= "align-items: center; align-items: center; display: flex; justify-content: flex-start; ">
+    <!-- <img style = "width: 100px;"src="C:\xampp\htdocs\img\bulma\Capturar.PNG" > -->
+
+    <h1 style="color: #8000FF;"> <b>Bora Emagrecer?</b> <br></h1>
+</div>
+
+
+
+
+<div style="display: flex;font-size: 32px; justify-content: flex-end; margin-right: 200px; align-items: center;">
+    
+</div>
+<div id="teste" style="justify-content: flex-end; display: flex; align-items: center; ">
+ <p style="display: flex; justify-content: flex-start; margin-right: 500px; font-size: 35px;">Veja momentos do dia a dia </p>
+ <img style="margin-right: 400px; width: 1500px;"src="logo.png">
+
+<h1 id="teste2 "style="margin-top: 45px; margin-right: 80px; font-size: 35px;">Bem vindo, <br> <span style="color: #8000FF;">  Faça seu Login </span> </h1>
+<div style="display: flex; justify-content: center; height: 80vh; margin-right: 85px; align-items: center;">
+   
+    <form class="box teste">
+  <div id="teste3" class="field" >
+    <label class="label">Email</label>
+    <div style = "width: 500px;" class="control">
+      <input id="email"class="input" type="email"  placeholder="e.g. seuemail@example.com" />
+    </div>
+  </div>
+
+  <div id="teste4 "class="field">
+    <label class="label">Password</label>
+    <div class="control">
+      <input id="password"class="input" type="password" placeholder="********" />
+    </div>
+  </div>
+
+<button id="btn-login" class="button is-purple" type="button">Faça seu login</button>
+
+<!-- Link de Cadastro estilizado como botão (mais correto semânticamente) -->
+<a href="cadastro.html" class="button is-purple">Cadastrar</a>
+
+</form>
+
+</div>
+
+</div>
+
+<a href="cadastro.html"></a>
+
+<script src="db.js"></script>
+<script src="auth.js"></script>
+</body>
+
+</html>
