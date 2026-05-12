@@ -1,112 +1,91 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro</title>
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
-    
-
-
-    <div style="display: flex; justify-content: center; align-items: center">
-        <h1 style="margin: 0;">Bem Vindo</h1>
-
-
-
-        <style>
-            body {
-                background-color: #e0e0e0;
-            }
-        </style>
-    </div>
-
-
-
+    <style>
+        body {
+            background-color: #f8fafc;
+        }
+        .card {
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            border-radius: 16px;
+        }
+        .brand-img {
+            max-width: 180px;
+            margin-bottom: 24px;
+        }
+    </style>
 </head>
 
-
-<img src="Endocrinologista+para+emagrecer-removebg-preview.png" alt="img"
-    style="width: 700px; float: right;display: block; margin: 0 auto;">
-<img src="saude-e-bem-estar-saude-bem-estar-bem-estar-edicase-saude-1708271551-removebg-preview.png" alt="img"
-    style="width: 700px; float: left ;display: block; margin: 0 auto;">
-
-
-<div style="text-align: center;">
-
-    <div style="justify-content: center; display: flex; ">
-
-
-        <div class="col-md-4">
-            <div class="mb-3">
-                <label for="exampleInputEmail1" class="form-label">Nome</label>
-                <input id="Nome" type="email" class="form-control" id="exampleInputEmail1" placeholder="Nome" required>
-            </div>
+<body>
+    <div class="container min-vh-100 d-flex flex-column justify-content-center align-items-center">
+        <img src="Endocrinologista+para+emagrecer-removebg-preview.png" alt="Logo" class="brand-img">
+        <div class="card p-4 w-100" style="max-width: 420px;">
+            <h2 class="text-center mb-4">Crie sua conta</h2>
+            <form autocomplete="off">
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input id="nome" name="nome" type="text" class="form-control" placeholder="Seu nome completo" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input id="email" name="email" type="email" class="form-control" placeholder="Seu email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="telefone" class="form-label">Telefone</label>
+                    <input id="telefone" name="telefone" type="tel" class="form-control" placeholder="(99) 99999-9999" required>
+                </div>
+                <div class="mb-3">
+                    <label for="senha" class="form-label">Senha</label>
+                    <input id="senha" name="senha" type="password" class="form-control" placeholder="Crie uma senha" required>
+                </div>
+                <div class="mb-3">
+                    <label for="resenha" class="form-label">Repetir senha</label>
+                    <input id="resenha" name="resenha" type="password" class="form-control" placeholder="Repita a senha" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label d-block">Gênero</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="genero" id="genero-masculino" value="masculino" required>
+                        <label class="form-check-label" for="genero-masculino">Masculino</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="genero" id="genero-feminino" value="feminino">
+                        <label class="form-check-label" for="genero-feminino">Feminino</label>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="objetivo" class="form-label">Objetivo</label>
+                    <select id="objetivo" name="objetivo" class="form-select" required>
+                        <option value="" selected disabled>Selecione seu objetivo</option>
+                        <option value="ganhar_massa">Ganhar massa</option>
+                        <option value="reduzir_massa">Reduzir massa</option>
+                    </select>
+                </div>
+                <div class="d-grid gap-2">
+                    <button id="salvar" type="submit" class="btn btn-primary">Cadastrar</button>
+                    <a id="sair" href="login.html" class="btn btn-outline-secondary">Sair</a>
+                </div>
+                <div id="erro" class="alert alert-danger mt-3 d-none" role="alert">As senhas não conferem</div>
+            </form>
         </div>
     </div>
-
-
-
-    <div style=" justify-content: center; display: flex;">
-        <div class="col-md-4">
-            <div class="mb-3">
-                <label for="exampleInputEmail1" class="form-label">Email</label>
-                <input id="Email" type="email" class="form-control" id="exampleInputEmail1" placeholder="Email" required>
-            </div>
-        </div>
-    </div>
-
-    <div style="display: flex; justify-content: center; ">
-        <div class="col-md-4">
-            <div class="mb-3">
-                <label for="exampleInputEmail1" class="form-label">Numero de Telefone</label>
-                <input id="Telefone " type="email" class="form-control" id="exampleInputEmail1" placeholder="Telefone" required>
-            </div>
-        </div>
-    </div>
-
-    <div style="display: flex; justify-content: center; ">
-        <div class="col-md-4">
-            <div class="mb-3">
-                <label for="exampleInputEmail1" class="form-label">Senha</label>
-                <input id="Senha" type="email" class="form-control" id="exampleInputEmail1" placeholder="Senha" required>
-            </div>
-
-            <div class="input-group mb-3">
-                <input id="resenha" name="resenha" type="password" placeholder="Repetir senha" class="form-control" required>
-            </div>
-        </div>
-    </div>
-
-    <div class="custom-control custom-radio custom-control-inline">
-        <input type="radio" id="genero-masculino" name="genero" class="custom-control-input" value="0" required>
-        <label class="custom-control-label" for="genero-masculino">Masculino</label>
-    </div>
-    <div class="custom-control custom-radio custom-control-inline mb-3">
-        <input type="radio" id="genero-feminino" name="genero" class="custom-control-input" value="1">
-        <label class="custom-control-label" for="genero-feminino">Feminino</label>
-    </div>
-
-
-<div class="input-group mb-3">
-                                <select id="objetivo" name="objetivo" class="form-control">
-                                    <option value="" selected disabled>Objetivo</option>
-                                    <option value="ganhar_massa">Ganhar massa</option>
-                                    <option value="reduzir_massa">Reduzir massa</option>
-                                </select>
-                            </div>
-
-    <a id="salvar"  href="#" class="btn btn-primary " tabindex="-1" role="button" type="submit" aria-disabled="false">Cadastrar</a>
-    <a id="sair" class="btn btn-primary false" tabindex="-1" role="button" aria-disabled="" href="login.html" class="button is-purple">Sair</a>
-</div>
-<div id="erro" class="alert alert-danger invisible mb-0" role="alert">As senhas não conferem</div>
-</form>
-</div>
-
-</div>
-
-<script src="db.js"></script>
-<script src="auth.js"></script>
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
 </body>
+            </div>
+        </div>
+    </div>
 
-</html>
+    <div style="display: flex; justify-content: center; ">
+        <div class="col-md-4">
+         
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: center; ">
+        <div class="col-md-4">
+        
+
+        </div>
+    </div>
+
+
